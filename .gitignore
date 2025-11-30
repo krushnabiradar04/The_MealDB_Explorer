@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env
+.vscode/
+.DS_Store
+coverage/
+npm-debug.log
+yarn-error.log
+.idea/
+*.log
+*.tsbuildinfo
+build/
+.cache/
+.next/
+out/
+.svelte-kit/
+.vite/
+*.local
+
+# MacOS
+*.swp
+Thumbs.db
+*.iml
+*.class
+*.jar
+
+# Python
+__pycache__/

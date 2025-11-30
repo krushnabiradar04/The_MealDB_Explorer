@@ -1,0 +1,31 @@
+.meal-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  background: #fff;
+}
+
+.meal-img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.meal-name {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.meal-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #ff4d4d;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.meal-btn:hover {
+  background: #d93636;
+}
